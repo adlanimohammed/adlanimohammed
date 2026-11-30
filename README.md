@@ -1,4 +1,4 @@
-## Hi there, I'm adlani mohammed 👋
+## Hi there, I'm mohammed adlani 👋
 
 ### 📫 Connect & Competitive Programming
 
